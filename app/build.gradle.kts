@@ -112,16 +112,16 @@ dependencies {
     // fit under compileSdk 37 / AGP 9.4.1, confirmed by resolving
     // animation-core out of each BOM and reading its aar-metadata.properties
     // rather than by trial and error.
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.11.01"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-core")
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     // Eyes
-    implementation("androidx.camera:camera-core:1.6.2")
-    implementation("androidx.camera:camera-camera2:1.6.2")
-    implementation("androidx.camera:camera-lifecycle:1.6.2")
+    implementation("androidx.camera:camera-core:1.7.0")
+    implementation("androidx.camera:camera-camera2:1.7.0")
+    implementation("androidx.camera:camera-lifecycle:1.7.0")
 
     // On-device vision models (bundled — no download, works offline)
     implementation("com.google.mlkit:image-labeling:17.0.9")
